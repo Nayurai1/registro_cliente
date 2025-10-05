@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Clientes</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="formulario-card">
+            <h1>Registro de Clientes</h1>
+            
+            <form id="formularioCliente">
+                <div class="campo-grupo">
+                    <label for="nombres">Nombres </label>
+                    <input type="text" id="nombres" name="nombres" required>
+                    <span class="mensaje-error" id="errorNombres"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="apellidos">Apellidos </label>
+                    <input type="text" id="apellidos" name="apellidos" required>
+                    <span class="mensaje-error" id="errorApellidos"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="cedula">Cédula </label>
+                    <input type="text" id="cedula" name="cedula" maxlength="10" required>
+                    <span class="mensaje-error" id="errorCedula"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="celular">Celular </label>
+                    <input type="text" id="celular" name="celular" maxlength="10" required>
+                    <span class="mensaje-error" id="errorCelular"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="correo">Correo Electrónico </label>
+                    <input type="text" id="correo" name="correo" required>
+                    <span class="mensaje-error" id="errorCorreo"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="direccion">Dirección </label>
+                    <textarea id="direccion" name="direccion" rows="3" required></textarea>
+                    <span class="mensaje-error" id="errorDireccion"></span>
+                </div>
+
+                <button type="submit" class="boton-enviar">Registrar Cliente</button>
+            </form>
+
+            <div id="mensajeExito" class="mensaje-exito oculto">
+                <p>✓ Cliente registrado correctamente</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

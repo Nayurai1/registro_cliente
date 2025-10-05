@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif; 
+    background-color: #9292e98b; 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 500px; 
+}
+
+.formulario-card {
+    background: #ffffffa5;
+    border-radius: 8px; 
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    border: 1px solid #ddd; 
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.subtitulo {
+    display: none; 
+}
+
+.campo-grupo {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc; 
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #007bff; 
+}
+
+textarea {
+    resize: vertical;
+}
+
+.mensaje-error {
+    display: block;
+    color: #dc3545; 
+    font-size: 12px;
+    margin-top: 5px;
+    min-height: 16px;
+}
+
+.boton-enviar {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    box-shadow: none; 
+}
+
+.boton-enviar:hover {
+    background-color: #0056b3;
+    transform: none; 
+}
+
+.mensaje-exito {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #e2f0e2; 
+    border: 1px solid #28a745;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.mensaje-exito p {
+    color: #28a745;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.oculto {
+    display: none;
+}
+
+
+input.error,
+textarea.error {
+    border-color: #dc3545;
+}
+
+input.valido,
+textarea.valido {
+    border-color: #28a745;
+}
